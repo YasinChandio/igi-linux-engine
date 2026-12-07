@@ -1,0 +1,9 @@
+build/
+runtime/
+prefix/
+*.o
+*.out
+*.exe
+*.tar.*
+*.zip
+*.7z
